@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>You're invited · Spur</title>
+<title>You're invited · Community</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="You've been invited to a private plan on Spur.">
-<meta property="og:title" content="You're invited to a plan on Spur">
-<meta property="og:description" content="Tap to open the invite in the Spur app.">
-<meta property="og:image" content="https://spur.surf/assets/og.png">
+<meta name="description" content="You've been invited to a private plan on Community.">
+<meta property="og:title" content="You're invited to a plan on Community">
+<meta property="og:description" content="Tap to open the invite in the Community app.">
+<meta property="og:image" content="https://thecommunity.city/assets/og.png">
 <meta name="theme-color" content="#F0EBE0">
 <meta name="color-scheme" content="light">
-<!-- Shows Spur's App Store banner in Safari; with Spur installed it reads "Open". -->
+<!-- Shows Community's App Store banner in Safari; with Community installed it reads "Open". -->
 <meta name="apple-itunes-app" content="app-id=6787741516">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,12 +35,12 @@
 <body>
 <main>
   <h1>You're invited 🎉</h1>
-  <p id="msg">Opening the plan in Spur…</p>
+  <p id="msg">Opening the plan in Community…</p>
   <div id="actions" hidden>
-    <a class="btn primary" id="openApp" href="#">Open in the Spur app</a>
-    <a class="btn secondary" id="store" href="https://apps.apple.com/app/id6787741516">Get Spur on the App Store</a>
-    <p class="small">Just installed it? Sign in, then come back and tap <strong>Open in the Spur app</strong>.</p>
-    <a class="quiet" id="web" href="https://app.spur.surf">Or open it in your browser</a>
+    <a class="btn primary" id="openApp" href="#">Open in the Community app</a>
+    <a class="btn secondary" id="store" href="https://apps.apple.com/app/id6787741516">Get Community on the App Store</a>
+    <p class="small">Just installed it? Sign in, then come back and tap <strong>Open in the Community app</strong>.</p>
+    <a class="quiet" id="web" href="https://app.thecommunity.city">Or open it in your browser</a>
   </div>
   <p id="bad" hidden>This invite link looks incomplete. Ask the host to send it again.</p>
 </main>
@@ -60,7 +60,7 @@
     return;
   }
   var appUrl = 'manusspurapp://' + path;
-  var webUrl = 'https://app.spur.surf/' + path;
+  var webUrl = 'https://app.thecommunity.city/' + path;
   document.getElementById('openApp').href = appUrl;
   document.getElementById('web').href = webUrl;
 
@@ -68,11 +68,11 @@
   if(!isPhone){ location.replace(webUrl); return; }
 
   // Try the app straight away. If it opens, this page goes to the
-  // background; if not (Spur not installed), show the choices.
+  // background; if not (Community not installed), show the choices.
   var shown = false;
   function showChoices(){
     if(shown) return; shown = true;
-    document.getElementById('msg').textContent = isPrivate ? 'Only people the host invited can see this plan. Open it in the Spur app:' : 'Open this plan in the Spur app:';
+    document.getElementById('msg').textContent = isPrivate ? 'Only people the host invited can see this plan. Open it in the Community app:' : 'Open this plan in the Community app:';
     document.getElementById('actions').hidden = false;
   }
   var timer = setTimeout(showChoices, 1500);

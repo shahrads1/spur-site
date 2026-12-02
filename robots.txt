@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://spur.surf/sitemap.xml
+Sitemap: https://thecommunity.city/sitemap.xml

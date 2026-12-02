@@ -1,6 +1,6 @@
-# Spur
+# Community
 
-> Spur is a Toronto-first mobile app for spontaneous in-person plans. Someone
+> Community is a Toronto-first mobile app for spontaneous in-person plans. Someone
 > posts a real activity at a real place and time (pickup basketball, bocce,
 > patio drinks) and people nearby join. It's free to use.
 
@@ -10,16 +10,16 @@ is blurred to roughly one kilometre before storage.
 
 ## Pages
 
-- [Home](https://spur.surf/): what Spur is, live example plans
-- [About](https://spur.surf/about.html): why it exists, how it keeps people accountable
-- [FAQ](https://spur.surf/faq.html): pricing (free), age (18+), safety, data
-- [Contact](https://spur.surf/contact.html): hello@spur.surf for support, venues, safety, privacy
-- [Privacy policy](https://spur.surf/privacy.html)
-- [Terms of service](https://spur.surf/terms.html)
-- [Community guidelines](https://spur.surf/community-guidelines.html)
-- [Safety guidelines](https://spur.surf/safety-guidelines.html)
+- [Home](https://thecommunity.city/): what Community is, live example plans
+- [About](https://thecommunity.city/about.html): why it exists, how it keeps people accountable
+- [FAQ](https://thecommunity.city/faq.html): pricing (free), age (18+), safety, data
+- [Contact](https://thecommunity.city/contact.html): hello@spur.surf for support, venues, safety, privacy
+- [Privacy policy](https://thecommunity.city/privacy.html)
+- [Terms of service](https://thecommunity.city/terms.html)
+- [Community guidelines](https://thecommunity.city/community-guidelines.html)
+- [Safety guidelines](https://thecommunity.city/safety-guidelines.html)
 
 ## App
 
-- [Web app](https://app.spur.surf/): the full product in the browser (login required)
+- [Web app](https://app.thecommunity.city/): the full product in the browser (login required)
 - iOS: on the App Store (https://apps.apple.com/app/id6787741516), Toronto-first
