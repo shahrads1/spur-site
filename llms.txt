@@ -13,7 +13,7 @@ is blurred to roughly one kilometre before storage.
 - [Home](https://thecommunity.city/): what Community is, live example plans
 - [About](https://thecommunity.city/about.html): why it exists, how it keeps people accountable
 - [FAQ](https://thecommunity.city/faq.html): pricing (free), age (18+), safety, data
-- [Contact](https://thecommunity.city/contact.html): hello@spur.surf for support, venues, safety, privacy
+- [Contact](https://thecommunity.city/contact.html): hello@thecommunity.city for support, venues, safety, privacy
 - [Privacy policy](https://thecommunity.city/privacy.html)
 - [Terms of service](https://thecommunity.city/terms.html)
 - [Community guidelines](https://thecommunity.city/community-guidelines.html)

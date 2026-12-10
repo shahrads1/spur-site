@@ -1,4 +1,4 @@
-Contact: mailto:hello@spur.surf
+Contact: mailto:hello@thecommunity.city
 Expires: 2027-08-01T00:00:00.000Z
 Preferred-Languages: en
 Canonical: https://thecommunity.city/.well-known/security.txt
