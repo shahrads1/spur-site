@@ -21,6 +21,7 @@
 <meta name="twitter:image" content="https://thecommunity.city/assets/og.png">
 <meta name="theme-color" content="#F0EBE0">
 <meta name="color-scheme" content="light">
+<meta name="apple-itunes-app" content="app-id=6787741516">
 <link rel="canonical" href="https://thecommunity.city/">
 <link rel="apple-touch-icon" href="/assets/icon.png">
 <script type="application/ld+json">
@@ -52,7 +53,7 @@
       "@type": "MobileApplication",
       "@id": "https://thecommunity.city/#app",
       "name": "Community",
-      "operatingSystem": "iOS",
+      "operatingSystem": "iOS, Android",
       "applicationCategory": "SocialNetworkingApplication",
       "url": "https://app.thecommunity.city/",
       "description": "Community helps you find your people in Toronto: regular games, clubs and crews you can join or start yourself. Toronto-first.",
@@ -3350,12 +3351,13 @@ var MS_KEY = 'spur_ms_session';
    Publish this page only AFTER the version is released in App Store Connect,
    or the link opens an unavailable listing. */
 var APP_STORE_URL = 'https://apps.apple.com/app/id6787741516';
+var PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.app.spurapp';
 function openApp(){
   var isPhone = /iPhone|iPad|Android/i.test(navigator.userAgent) || window.matchMedia('(max-width: 900px)').matches;
   if(isPhone){
     /* phones get the NATIVE app: try the deep link; if Community isn't
-       installed, fall through to the App Store. No web-app-on-a-phone. */
-    var fallback = APP_STORE_URL;
+       installed, fall through to that phone's own store. No web-app-on-a-phone. */
+    var fallback = /Android/i.test(navigator.userAgent) ? PLAY_STORE_URL : APP_STORE_URL;
     var t = setTimeout(function(){ location.href = fallback; }, 1600);
     window.addEventListener('pagehide', function(){ clearTimeout(t); }, {once:true});
     document.addEventListener('visibilitychange', function(){ if(document.hidden) clearTimeout(t); }, {once:true});

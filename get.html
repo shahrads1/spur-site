@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get the Community app · iPhone and Android</title>
+<meta name="description" content="Download Community for iPhone or Android. Find people in Toronto and the GTA for pickup sports, drop-ins and activities. 18+.">
+<meta property="og:title" content="Get the Community app">
+<meta property="og:description" content="Pickup sports, drop-ins and activities in Toronto and the GTA. For iPhone and Android.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thecommunity.city/get">
+<meta property="og:image" content="https://thecommunity.city/assets/og.png">
+<meta name="theme-color" content="#F0EBE0">
+<meta name="color-scheme" content="light">
+<meta name="apple-itunes-app" content="app-id=6787741516">
+<link rel="canonical" href="https://thecommunity.city/get">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#F0EBE0;--path:#DE4F2B;--ink:#2A2E2B;--paper:#FFFFFF}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--cream);color:var(--ink);font-family:'Bricolage Grotesque',system-ui,sans-serif;padding:24px 16px}
+  main{width:100%;max-width:420px;text-align:center}
+  h1{font-weight:800;font-size:30px;margin:0 0 10px}
+  p{font-size:17px;line-height:1.5;margin:0 0 18px}
+  a.btn{display:block;width:100%;padding:16px;border-radius:14px;font-weight:800;font-size:17px;text-decoration:none;margin-bottom:12px}
+  .primary{background:var(--path);color:var(--paper)}
+  .secondary{background:var(--paper);color:var(--ink);border:1.5px solid var(--ink)}
+  .quiet{color:var(--ink);opacity:.7;font-size:15px;text-decoration:underline}
+  .small{font-size:14px;opacity:.7}
+  .icon{width:84px;height:84px;border-radius:20px;display:block;margin:0 auto 18px}
+  .qr{display:none;width:190px;height:190px;border-radius:14px;margin:0 auto 10px}
+  @media (min-width:901px){.qr{display:block}}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="/assets/icon.png" alt="" width="84" height="84">
+  <h1>Get Community</h1>
+  <p>Find people in Toronto and the GTA for pickup sports, drop-ins and activities.</p>
+  <div id="desktop"><img class="qr" src="/assets/get-qr.svg" alt="QR code that opens this page on your phone" width="190" height="190">
+  </div>
+  <a class="btn primary" id="ios" href="https://apps.apple.com/app/id6787741516">Download for iPhone</a>
+  <a class="btn primary" id="android" href="https://play.google.com/store/apps/details?id=com.app.spurapp">Download for Android</a>
+  <a class="quiet" href="https://app.thecommunity.city">Or use it in your browser</a>
+  <p class="small" style="margin-top:18px">18+ only</p>
+</main>
+<script>
+/* The one link for ads, posts and QR codes. Phones go straight to their own
+   store. The buttons stay on the page because some in-app browsers
+   (Instagram, TikTok) block an automatic jump. */
+(function(){
+  var ua = navigator.userAgent;
+  var android = /Android/i.test(ua);
+  // iPadOS reports itself as a Mac, but only an iPad has a touch screen.
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var mine = android ? 'android' : ios ? 'ios' : null;
+  if(!mine) return;
+  var other = document.getElementById(mine === 'ios' ? 'android' : 'ios');
+  other.className = 'btn secondary';
+  var btn = document.getElementById(mine);
+  btn.parentNode.insertBefore(btn, btn.parentNode.querySelector('.btn'));
+  document.getElementById('desktop').hidden = true;
+  // Only jump on a first visit, so the Back button does not bounce people out again.
+  try { if(sessionStorage.getItem('get_sent')) return; sessionStorage.setItem('get_sent', '1'); } catch(e) {}
+  location.href = btn.href;
+})();
+</script>
+</body>
+</html>

@@ -39,6 +39,7 @@
   <div id="actions" hidden>
     <a class="btn primary" id="openApp" href="#">Open in the Community app</a>
     <a class="btn secondary" id="store" href="https://apps.apple.com/app/id6787741516">Get Community on the App Store</a>
+    <a class="btn secondary" id="play" href="https://play.google.com/store/apps/details?id=com.app.spurapp" hidden>Get Community on Google Play</a>
     <p class="small">Just installed it? Sign in, then come back and tap <strong>Open in the Community app</strong>.</p>
     <a class="quiet" id="web" href="https://app.thecommunity.city">Or open it in your browser</a>
   </div>
@@ -66,6 +67,7 @@
 
   var isPhone = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
   if(!isPhone){ location.replace(webUrl); return; }
+  if(/Android/i.test(navigator.userAgent)){ document.getElementById('store').hidden = true; document.getElementById('play').hidden = false; }
 
   // Try the app straight away. If it opens, this page goes to the
   // background; if not (Community not installed), show the choices.

@@ -22,4 +22,6 @@ is blurred to roughly one kilometre before storage.
 ## App
 
 - [Web app](https://app.thecommunity.city/): the full product in the browser (login required)
+- Download page for both phones: https://thecommunity.city/get
 - iOS: on the App Store (https://apps.apple.com/app/id6787741516), Toronto-first
+- Android: on Google Play (https://play.google.com/store/apps/details?id=com.app.spurapp), Toronto-first
